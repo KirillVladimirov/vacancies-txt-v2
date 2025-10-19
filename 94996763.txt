@@ -1,0 +1,14 @@
+ID: 94996763
+TITLE: Fullstack js developer
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Полная занятость, полный день, офис. Стек:JavaScript (ES+), NodeJS, TypeScript, VueJS, React, Redux, CSS-modules, SASS, Webpack Требования:- Опыт разработки от 3 лет- Опыт продуктовой разработки (2х недельные спирнты)- Опыт коммерческой разработки от двух лет в enterprise сфере (разработка систем документооборота, ECM, DMS, CRM, ERP).- Опыт работы с чужим исходным кодом- Опыт разработки web-сервисов (Rest API);- Опыт использования ReactJS, JavaScript, TypeScript, NodeJs- Опыт в проектировании схемы БД - PostgreSQL- Опыт работы в RabbitMQ и Kafka- Опыт работы с Linux Ubuntu, Nginx, Docker, k8s, Redis Задачи:- Расширять функционал текущей версии продукта- Писать элегантный и поддерживаемый код, обеспечивая масштабируемость- Взаимодействовать с другими участниками команды: разработчиками, тестировщиками, дизайнером и бизнес-аналитиком- Участвовать в code-review Будет большим плюсом:- Опыт работы с чужим исходным кодом- Участие (внесение личного вклада) в opensource проектах. Технологии, которые мы используем:- Docker, k8s;- Gitlab CI, Ansible;- Elasticsearch, Postgres, Redis;- Nginx, Grafana, Graylog;- Bash, Python, Go, NodeJS, C/C++; Приложения на Python, VueJS, C/C++, NodeJS.
+----
+SKILLS:
+nan
+----

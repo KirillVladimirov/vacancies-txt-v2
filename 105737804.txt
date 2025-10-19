@@ -1,0 +1,14 @@
+ID: 105737804
+TITLE: Devops инженер
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Чем предстоит заниматься:  Поддержка существующих CI/CD gitlab сценариев, для процессов разработки/сборки/тестирования/инсталляции приложений и инфраструктуры Разработка Helm charts Докеризация классических приложений Поддержка k8s кластеров, их тюниннг и настройка новых инсталляций по мере необходимости Поддержка/создание Ansible сценариев для работы с инфраструктурными задачами Подключение сервисов к SSO Доработка и расширение мониторинга системы с использованием Grafana / Prometheus / ELK / Graylog Установка обновлений ПО Внедрение новых технологий.  Стек используемых технологий:  Docker Docker-compose PostgreSQL/MySQL Grafana / Prometheus Kubernetes Helm Gitlab Ansible Nginx / Ingress  Плюсом будет знание:  Clickhouse Minio Keycloak / LDAP / Authentic Graylog / Loki ELK (Kibana + APM) Airflow NiFi Vault ArgoCD / Flux kyverno Знание языков программирования
+----
+SKILLS:
+nan
+----

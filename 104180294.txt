@@ -1,0 +1,14 @@
+ID: 104180294
+TITLE: DevOps
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Мы продаем участки по гектару и соткам, строим поселки (уже 45+), дороги, ЛЭП. Создаем кооперативы собственников, занимаемся с/х обработкой поселков (свой парк техники), создаем IT-инфраструктуру вокруг всего этого. Задачи:   Описание конфигураций инфраструктуры;   Внедрение opensource решений;   Ведение документации;   Настройка CI/CD;   Настройки сред окружения.   Требования:   Уверенное знание linux;   Опыт работы и понимание CI/CD;   Опыт работы и понимание docker, containerd;   Опыт работы с kubernetes;   Опыт работы с helm;   Git;   Желание учиться и развиваться.   Будет плюсом:    Опыт работы Terraform / Ansible / Chef и др.;   Опыт работы с YC / GCP / AWS и др. облачными платформами;   Опыт работы с php-fpm, nginx unit;   Опыт работы с wireguard, openvpn;   Опыт работы с pfsense, ng-firewall;   Опыт администрирования PostgreSQL;   Опыт работы с системами мониторинга Grafana / Prometheus / ELK / EFK.   Стек:   PHP 8 / Typescript 4 / Go 1.17;   PostgreSQL 15 / MySQL 8;   Kubernetes;   Prometheus / Grafana;   Gitlab / Gitlab CI.     Мы постоянно развиваемся, поэтому готовы делиться знаниями с вами, обучать используемым и новым технологиям своих коллег!
+----
+SKILLS:
+Git, Docker, MySQL, Linux, Gitlab, ci, Kubernetes, Helm, PostgreSQL
+----

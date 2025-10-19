@@ -1,0 +1,14 @@
+ID: 93819253
+TITLE: Middle JAVA Backend Developer, Vaadin UI, Remote
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Our team is looking for a Middle JAVA Backend Developer to join our team in building next-generation microservice-based enterprise applications. As a Backend developer, you will be part of an agile team with Backend and Frontend developers, Product Owners, and QA engineers. You will work with JAVA Spring Framework, PostgreSQL, and GitLab. Job responsibilities:  Builds enterprise web applications through the full technology stack, including backend server-based development, front-end server and client-based development, database design, and integration. Writes high-quality software code that utilizes unit testing to ensure a high degree of software craftsmanship  Requirements:  Strong analytical and problem-solving skills Expertise in Java 8+ APIs Knowledge of common Spring frameworks: Security, REST, JPA Data/process modeling and database design skills (generic RDBMS, Elasticsearch) Vaadin UI framework Good verbal and written communication skills in English are required  We welcome:  Experience in development projects for Hospitality / Wellness / Medical industries Docker Experience in building secure, high-load-optimized applications  We Offer:  Possibility to work remotely (from home etc.) International company, enthusiastic environment Motivating remuneration package Competitive annual bonus scheme Wide possibilities for training and professional growth
+----
+SKILLS:
+nan
+----

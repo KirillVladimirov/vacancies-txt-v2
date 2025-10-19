@@ -1,0 +1,14 @@
+ID: 91184696
+TITLE: DevOps инженер
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Обязанности:   Написание helm чарто k8s, swarm, docker Построение ci cd(Jenkins, Teamcity, Gitlab ci) Обвязка мониторингом , алертинг, terraform, ansible       Требования:   Знание CI/CD(gitlab, jenkins), Системы мониторинга(Elk, Prometheus, Loki, Zabbix), Виртуализация(openstack,vmware), Знание (python,go), Умение работать с docker,swarm, Kubernetes, DB(mysql,postgress), Хорошее понимание Linux, Ansible, terraform. Настройка nginx, экспортеров, это все нужные знания, не обязательно все должен уметь, достаточно понимания как все работает, язык программирования go или python Условия:   График 5/2 Режим с 10:00-19:00 Работа удаленная, можно работать с любой точки мира
+----
+SKILLS:
+Аналитика, Технологические процессы, PostgreSQL, Bash, Kubernetes, Zabbix, Docker, DevOps, Grafana, ELK, Prometheus, Git, Jenkins, Ansible, TeamCity, Elasticsearch, Terraform
+----

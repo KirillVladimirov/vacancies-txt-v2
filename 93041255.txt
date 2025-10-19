@@ -1,0 +1,14 @@
+ID: 93041255
+TITLE: Frontend-разработчик
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Обязанности:    Проектирование и разработка программного обеспечения -Анализ требований и проектирование системы -Написание технической документации  -Соблюдение стандартов кодирования    Требования:    Microfrontend -Angular/React -MS SQL/PostgreSQL -Jira, Gitlab CI/CD, Confluence -JavaScript, Typescript -ngnix, Docker, postman -Знание UML, C4 -опыт от 3 лет   Рассматриваем также гибридный формат работы. В компании имеется медицинская страховка и годовой бонус.
+----
+SKILLS:
+nan
+----

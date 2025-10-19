@@ -1,0 +1,14 @@
+ID: 103123599
+TITLE: Senior Golang developer
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Обратите внимание на основные требования вакансии:Уровень английского - от В2;Опыт разработки на Go от 4 лет, рассматриваются только backend разработчики;Рассматриваются кандидаты из разных стран.   The company is a fintech developer and liquidity provider for brokerage companies, banks and investment funds. Also the company has a large arsenal of products and services that can work with any fintech project, we even have our own trading platform. Responsibilities: -Validate business and system requirements from Product Managers & Architects to transfer requirements into code;-Develop services around realtime data processing, warehousing, cloud computing;-Participate in DevOps, continuous development and integration frameworks;;-Programming in Go high-level language;-Ensure all appropriate documentation of processes and source code is created and maintained;-Communicate effectively with colleagues, leaders, and customers throughout the organization;-Participate in expert level troubleshooting and resolve bugs through root cause analysis, data and system investigation.   Obligatory: -Strong proficiency in the Go programming language for 4 years, with a solid understanding of its core concepts and idiomatic usage and the principles of writing concurrent code;-Deep understanding of synchronization mechanisms;-Experience working with message brokers and a deep understanding of how they operate;-Experience with external caching servers;-Advanced understanding of microservices architecture design principles;-Experience with SQL databases and skills in working with them;-Experience with protobuf and gRPC;-Knowledge of SOLID, design patterns, and the experience of applying them;-Experience with Kubernetes. Conditions:-Official registration;-Performance review, salary review;-Voluntary health insurance;-Remote work all over the world;-English courses at the expense of the company;-Development and professional growth.
+----
+SKILLS:
+Golang
+----

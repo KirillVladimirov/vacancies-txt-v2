@@ -1,0 +1,14 @@
+ID: 91324244
+TITLE: DevOps Engineer
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Мы очень активно растем и прямо сейчас ищем DevOps-инженера в команду Data. Чем нужно будет заниматься?  Поддерживать инфраструктуру отделов Data Science, Data Engineering, Data Analytics; Развивать процессы CI/CD в рамках используемых DS/DE/DA инструментов; Настраивать существующие инструменты и разворачивать новые в k8s.  Что мы ждем от будущего коллеги:  Опыт разработки на Python на уровне скриптов, понимание кода; Понимание требований к работе Python-приложений в нагруженной среде; Знакомство с Airflow; Понимание принципов работы Kubernetes; Практический опыт работы с Terraform\Terragrunt и Ansible.
+----
+SKILLS:
+Python, Docker, Airflow, Kubernetes, Kafka, Terraform, Gitlab
+----

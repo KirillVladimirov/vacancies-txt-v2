@@ -1,0 +1,14 @@
+ID: 105628920
+TITLE: Data Scientist (Computer Vision)
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Обязанности:  Разрабатывать и тестировать модели детекции, классификациии др. Оптимизация моделей по памяти и продолжительности выполнения  Требования:  Техническое или математическое образование Свободно владеете Python, PyTorch, Tensorflow, OpenCV Опыт в разработке алгоритмов компьютерного зрения (Object Detection, Semantic Segmentation, Instance Segmentation, Motion detection и др)  Условия:  удаленная работа возможно совместительство
+----
+SKILLS:
+Python, PyTorch, OpenCV
+----

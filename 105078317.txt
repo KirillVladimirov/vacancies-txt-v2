@@ -1,0 +1,14 @@
+ID: 105078317
+TITLE: Mobile React Native developer, New Zealand
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+RELOCATION!   Оформляем рабочую ВИЗУ, через 5 лет можете оформлять гражданство! Ideally, we are looking for someone who has:  fluent English (both written and verbal form) 3+ years in a development role Applicable qualification in software development or computer science Solid experience in mobile development, being familiar with publishing apps to Android and iOS stores (ReactNative) NativeScript with Javascript, Typescript REST API development Java 8 or higher, Spring/Spring-boot a plus SQL, PostgreSQL a plus Git Experience in DevOps technologies like Azure, AWS and Docker a plus  Why should you join us?  We provide work visa We greatly value good work life balance, which is why we provide flexible work arrangements, and working overtime is the exception, not the rule We live a flat team structure, the directors work alongside you and are happy to have a chat any time Our processes are lean and agile, you won’t have to cut through lots of red tape to get things done Our company favors projects that directly improve peoples lives. Simply put, you'll be able to work on stuff that matters, and that you'll be proud to tell your family and friends about You’ll have awesome co-workers work alongside and share knowledge with you, with deep experience and expertise and quite a few PhDs in the mix We will actively support your up skilling and career growth We offer competitive remuneration packages
+----
+SKILLS:
+Английский язык, SQL, Android, iOS, Mobile, React Native
+----

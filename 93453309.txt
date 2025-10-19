@@ -1,0 +1,14 @@
+ID: 93453309
+TITLE: DevOps Engineer (Core)
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Experience: 3+ yearsTech stack: Ansible, Terraform, Helm, Prometheus, Grafana, Gitlab.Work format: office or remote Mayflower is a technology company that alters the entertainment industry to a new level of perception and engagement. We are building the future of live entertainment. We believe that by providing people with the best and highest-quality live streaming experience in entertainment, we can tackle the world’s “problems” better, together! Responsibilities:   Develop and support roles\chars\modules for IaC;   Deliver adequate monitoring and failsafe solutions(HA, DRP) for internal services;   Support and scale company internal opensource and enterprise services, such as:Proxies, DNS, caches, gateways, etc.Prometheus\VictoriaMetrics, Grafana, ELK.Gitlab, Nexus, Jira, Confluence.   Requirements:   Good knowledge of Ansible, Nginx, Prometheus;   Experience supporting production HA-services and working with opensource services.   It will be plus:   Experience supporting Gitlab\Jira\Confluence as administrator;   Ability to read and write code in Python\Go;   Knowledge how to deploy and maintain production-grade observability solutions(monitoring, logging, tracing).   Conditions:    A steep springboard for personal and professional growth;   Employment contract under EU law, fully white salary, work visa for 3 years, company support in obtaining work visas for family members;   Full relocation package (tickets to Limassol for you and your family, taxi to the office, apartments for the first month at our expense);   Developing your professional competencies through courses and/or conferences;   Language courses, mindfulness webinars, corporate discounts on Coursera and other platforms, corporate incentive programs;   Free catering in the office, and a free cafeteria with a health bar;   The equipped office in the center of the city;   Medical insurance for the whole family, mobile package, support with the purchase of a car, and covering of school/kindergartens expenses;   New MacBook / iMac;   The possibility of self-realization, and the possibility to influence technical decisions making;   Big friendly community, IT international teams, corporate events, team buildings, and hackathons.
+----
+SKILLS:
+Linux, Администрирование серверов Linux, Ansible, Python, Prometheus, Terraform, Golang, Kubernetes, Nginx, Grafana
+----

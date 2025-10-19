@@ -1,0 +1,14 @@
+ID: 93825767
+TITLE: Vue.JS/Nuxt.JS разработчик
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+В компанию DMU Tech. Возможно оформление в Грузии. Обязанности: Писать код: JavaScript, TypeScript, Vue.js, Nuxt.js Требования: Понимание принципов REST API Умение работать с git Уверенный опыт разработки SSR приложений; Опыт работы в команде;Опыт разработки e-commerce проектов; Хорошее знание Nuxt.Js, Vue.Js;Опыт работы Jest / Vue-Test-Utils Проводить Code Review и участвовать в проработке технологического развития проекта: модульность, архитектура, рефакторинг; Коммерческий опыт работы от 3 лет; Условия: Удаленная работа; Работа в команде;Будет плюсом:Знание React.Js, Node.Js
+----
+SKILLS:
+JavaScript, Vue.js, Node.js, Git, Nuxt.js, Docker, API
+----

@@ -1,0 +1,14 @@
+ID: 93493370
+TITLE: Разработчик Javascript
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Responsibilities 1. End-to-End Development: Develop and maintain web and mobile applications, ensuring seamless functionality from front-end to back-end. 2. Architecture Design: Design and implement efficient, scalable, and maintainable code architecture. 3. Code Review and Quality Assurance: Lead code reviews and maintain high standards for quality and reliability. 4. Technical Leadership: Provide technical guidance and mentorship to junior developers. 5. Problem-Solving: Troubleshoot and resolve complex technical issues. 6. Collaboration with Cross-Functional Teams: Work closely with project managers, designers, and other developers to ensure cohesive and timely project execution. 7. Continuous Integration/Continuous Deployment (CI/CD): Implement and maintain CI/CD pipelines. 8. Innovative Solutioning: Stay abreast of emerging technologies and propose innovative solutions to improve application performance and user experience.   Requirements 1. Professional Experience: Minimum of 5 years of experience in full-stack development. 2. Strong Technical Skills: Proficiency in JavaScript, Node.js, React, and other relevant technologies in the JavaScript ecosystem. 3. Database Proficiency: Experience with database design and management, SQL and NoSQL databases. 4. Version Control Expertise: Proficiency in using version control systems, such as Git. 5. Strong Problem-Solving Skills: Ability to tackle challenging programming and design problems. 6. Excellent Communication: Strong verbal and written communication skills. 7. Team Player: Demonstrated ability to work effectively in a collaborative team environment.   Nice to Haves 1. Leadership Experience: Prior experience leading a development team or projects. 2. Cloud Computing Skills: Experience with cloud services like AWS, Azure, or Google Cloud. 3. Containerization and Orchestration: Familiarity with Docker, Kubernetes, or similar technologies. 4. DevOps Experience: Understanding of DevOps practices and tools. 5. Continuous Learning Attitude: Keen interest in staying updated with the latest industry trends and technologies. 6. Agile/Scrum Experience: Experience working in an Agile or Scrum development environment. 7. Contributions to Open Source: Active participation in open-source projects or communities. 8. Educational Background: Bachelor’s or Master’s degree in Computer Science, Software Engineering, or related field.
+----
+SKILLS:
+JavaScript, Node.js, Английский язык
+----

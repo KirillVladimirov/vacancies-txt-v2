@@ -1,0 +1,14 @@
+ID: 93554436
+TITLE: Системный администратор (DevOps-инженер)
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Обязанности: Эксплуатация IP сети связи на базе оборудования Mikrotik, DlinkНастройка и обслуживание оборудования LANУстранение неполадокНаписание микро скриптовПомощь с офисным оборудованием и сетьюВозможно участие в построении и обслуживании микросервисной архитектурыПомощь в настройке деплоя Мониторинг состояния сервисов Требования: знание Linux/UNIXsql (Postgres)ssl, lets encryptHTTP, HTTPS, RESP APIgitумение писать bash, perl, python скриптыосновы python, опыт написания api, работы с файлами и базамиОпыт работы с оборудованием Mikrotik, Dlinkvpn, ipsecGitlab CICDDocker, Docker Compose, LXCsshtls, smtp,dnsnginx, apache serverможете вносить правки в iptablesElasticSearch, kibanaprometheus/grafana Будет плюсом k8sRabbitMQC#, ASP.NET or UnityFlutter or React Native Условия: Оформление по ТК РФ (социальный пакет) Аккредитованная IT-компания
+----
+SKILLS:
+nan
+----

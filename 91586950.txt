@@ -1,0 +1,14 @@
+ID: 91586950
+TITLE: DevOps инженер / SRE
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Кто мы: Азалия – онлайн направление крупнейшего холдинга по продаже свежих цветов и декора в России. В данный момент мы активно развиваем интернет-магазин azalianow.ru и расширяем команду. Наша команда разработки: - 2 backend разработчика - 2 frontend разработчика - 2 мобильных разработчика - Automation QA Engineer - DevOps Что мы используем: - TypeScript - Node.js (NestJS, PostgreSQL, Knex) - качество кода: prettier, eslint - Яндекс Cloud - Gitlab, Gitlab CI/CD - Docker, k8s - Discord, Zoom Условия:- Работа в офисе, гибрид- График 5/2 - Рабочий день с 9:00 до 18:00 - Часовой пояс GMT+3 - Испытательный срок 1 месяц Что мы ожидаем: - Автоматизация и оркестрация (Ansible, Terraform). - Управление контейнерами (Docker, Kubernetes). - Опыт с облачными платформами (AWS, Azure). - Навыки CI/CD (Jenkins, GitLab CI/CD). - Мониторинг и логирование (Prometheus, Grafana, ELK Stack). - Знание безопасности DevOps и управление доступом. - Скриптинг (Bash, Python). - Управление конфигурацией (Ansible, Puppet, Chef).
+----
+SKILLS:
+nan
+----

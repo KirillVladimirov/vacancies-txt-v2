@@ -1,0 +1,14 @@
+ID: 91603383
+TITLE: Dev Ops in Startup
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+Probabilistic.ru is seeking a motivated Junior DevOps Engineer to join our growing team. Our ideal candidate is a committed, creative professional who is passionate about helping us streamline our development operations and processes.   Key Responsibilities:  Assist in the design and implementation of best practice DevOps processes including continuous integration, continuous delivery, and automation. Maintain and enhance our cloud infrastructure to ensure optimal performance, availability, and security. Collaborate with the development team to troubleshoot software issues and ensure timely resolution. Participate in system design consulting, platform management, and capacity planning. Contribute to the creation and maintenance of system documentation.    Required Skills:  English, we are an English-speaking startup located in Moscow Understanding of software development and programming languages (Python, Others is a bonus). Familiarity with version control systems (Git). Basic understanding of cloud platforms (Yandex Cloud). Basic understanding of containerization technologies (Docker, Kubernetes, etc.). Strong problem-solving skills and attention to detail.  Education:  Bachelor's degree in Computer Science, Software Engineering, or a related field; or equivalent work experience.  This is an entry-level position and training will be provided. We look for potential and a willingness to learn more than specific experience. This role offers a unique opportunity to learn, grow, and contribute to an exciting startup environment.   The Startup in the seed stage with set up CI/CD, close to having MVP. We follow Scrum.
+----
+SKILLS:
+Python, Git, Jenkins
+----

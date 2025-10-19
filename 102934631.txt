@@ -1,0 +1,14 @@
+ID: 102934631
+TITLE: PR manager
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-08-23
+URL: 
+----
+DESCRIPTION:
+UBD Network Project is a blockchain startup in the field of decentralised asset management with three main products:  Decentralised Trusts - a smart contract builder that allows the user to program the algorithm of inheritance and/or management of their funds through a smart contract by themselves, levelling the risks of a third party and without programming skills UBDN project token, which allows the user to receive payments for servicing created trusts and verifying transactions. UBD algorithmic stablecoin, which is backed by BTC, ETH, USDT, USDC, DAI. A product with the issuance of physical and virtual VISA/MasterCard cards linked to our UBDN and UBD tokens is also planned  What to do:  Speaking at conferences Conducting AMA sessions Interviews with journalists Interviewing bloggers  Requirements:  Availability of a foreign passport Experience of working as a PR manager Strong communication skills Presentable appearance No fear of public speaking Understanding and personal experience in the field of w3, blockchain technology, cryptocurrencies - will be an advantage Passion for the crypto industry and the desire to make a significant impact on it Knowledge of other foreign languages will be a huge plus  Conditions:  Remote working format from anywhere in the world; Willingness to travel; Salary is discussed with each candidate personally
+----
+SKILLS:
+blockchain, Английский язык, PR manager, Публичные выступления, Работа со СМИ, Организаторские навыки, Навыки презентации, Взаимодействие с телевидением
+----

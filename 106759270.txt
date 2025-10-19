@@ -1,0 +1,14 @@
+ID: 106759270
+TITLE: Senior DevOps Engineer (Relocation in Uzbekistan)
+COMPANY: 
+LOCATION: 
+SALARY: 
+DATE: 2024-09-05
+URL: 
+----
+DESCRIPTION:
+Payme is one of the most popular payment and transfer applications in Uzbekistan. Since 2023, Payme has been part of TBC Bank Group PLC. With Payme, transactions become convenient and secure, and topping up mobile phones, paying for utilities, and many other services are quick and easy. Our mission is to make financial operations accessible and effortless for everyone. We are currently looking for an experienced DevOps Engineer (Middle/Senior) to join our team in developing and maintaining our high-load digital platforms. Your task will be to ensure continuous delivery and automation of infrastructure, improving our deployment and monitoring processes. Functional Tasks:  Develop and maintain infrastructure for deploying and managing applications and services; Support and optimize existing systems; Monitor and optimize infrastructure performance; Ensure the security and reliability of the infrastructure; Collaborate with development and support teams to resolve technical issues.  What We Expect:  Experience with Docker and Kubernetes; Prometheus, Grafana, Zabbix for monitoring; ELK (Elasticsearch, Kibana) for logging; Kafka and Redis for data processing; Automating development with GitLab CI/CD and Git; Working with PostgreSQL databases; Nginx and IIS for web servers; Scripting in Bash and Python.  Working with us means:  An open atmosphere and vibrant team life without unnecessary bureaucracy or dress code; Medical insurance with extended coverage after the probation period; Coverage for conference participation, discounts for English language courses, and access to educational platforms (Coursera, Udemy); Internal meetups: lightning & thunder talks; High-performance equipment and additional monitors for productive work; Class “A” office in the city center, near Abdulla Qodiriy Metro Station; A multicultural team (Georgia, Russia, Poland, Kazakhstan, Kyrgyzstan, Ukraine, Tajikistan); Referral program "Bring a Friend" with bonus opportunities; Coffee points for snacks at any time; Team-building and sports events that foster team spirit.
+----
+SKILLS:
+nan
+----
